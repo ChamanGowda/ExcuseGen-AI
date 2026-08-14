@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ExcuseGen AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🤖 ExcuseGen AI</h1>
+
+        <p class="subtitle">
+            Need an excuse? Let AI handle it!
+        </p>
+
+        <div class="card">
+
+            <label for="situation">What's the situation?</label>
+
+            <select id="situation">
+                <option value="late to college">Late to college</option>
+                <option value="missed an assignment">Missed an assignment</option>
+                <option value="missed a class">Missed a class</option>
+                <option value="forgot homework">Forgot homework</option>
+                <option value="late for a meeting">Late for a meeting</option>
+            </select>
+
+
+            <label for="tone">Choose a tone</label>
+
+            <select id="tone">
+                <option value="funny">Funny 😂</option>
+                <option value="professional">Professional 💼</option>
+                <option value="dramatic">Dramatic 🎭</option>
+                <option value="creative">Creative ✨</option>
+            </select>
+
+
+            <button onclick="generateExcuse()">
+                ✨ Generate Excuse
+            </button>
+
+
+            <div id="result" class="result">
+
+                <h2>Your Excuse</h2>
+
+                <p id="excuse">
+                    Your excuse will appear here...
+                </p>
+
+                <button
+                    id="copyButton"
+                    class="copy-button"
+                    onclick="copyExcuse()">
+                    📋 Copy
+                </button>
+
+            </div>
+
+        </div>
+
+        <p class="footer">
+            Built with AWS & Amazon Bedrock
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
